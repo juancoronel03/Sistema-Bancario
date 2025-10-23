@@ -1,0 +1,4 @@
+fechaHora;numeroCuenta;titular;tipoMovimiento;monto;saldo;descripcion
+2025-10-18 13:59;123456789;juan felipe coronel;DEPOSITO;45000,00;45000,00;Deposito en cuenta
+2025-10-18 14:04;12345;juan felipe;DEPOSITO;85000,00;90000,00;Deposito en cuenta
+2025-10-18 14:04;12345;juan felipe;RETIRO;65000,00;24998,00;Retiro con comision de 2.0
